@@ -1,0 +1,68 @@
+{
+  "username": "aditya2806406",
+  "name": "ADITYA",
+  "role": "CSE Student | Exploring Software, Data & AI",
+  "location": "India",
+  "about": [
+    {
+      "message": "Exploring new technologies and building practical software solutions.",
+      "date": "2026-12"
+    },
+    {
+      "message": "Strengthening my foundation in Java, DSA, problem-solving and core computer science.",
+      "date": "2026-06"
+    },
+    {
+      "message": "Working on practical projects across software development, data and AI.",
+      "date": "2025-11"
+    },
+    {
+      "message": "Started my B.Tech journey in Computer Science and Engineering in 2024, continuously learning and growing through hands-on development.",
+      "date": "2024-08"
+    }
+  ],
+  "stack": [
+    "Java",
+    "Python",
+    "JavaScript",
+    "React",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "SQL",
+    "HTML5",
+    "CSS3",
+    "Tailwind CSS",
+    "Power BI",
+    "Excel",
+    "Streamlit",
+    "Git",
+    "Docker"
+  ],
+  "includeForks": false,
+  "excludeRepos": ["aditya2806406", "agentguard-test"],
+  "featuredRepos": [],
+  "links": {
+    "instagram": "",
+    "github": "https://github.com/aditya2806406",
+    "linkedin": "",
+    "email": ""
+  },
+  "accent": "red",
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}

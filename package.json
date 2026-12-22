@@ -1,0 +1,27 @@
+{
+  "name": "aditya2806406",
+  "version": "1.0.0",
+  "description": "Animated GitHub profile README generator",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aditya2806406/aditya2806406.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/aditya2806406/aditya2806406/issues"
+  },
+  "homepage": "https://github.com/aditya2806406/aditya2806406#readme",
+  "dependencies": {
+    "@imgly/background-removal-node": "1.4.5",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}
